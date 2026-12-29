@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #c59d4f;
+  --color-gold-dark: #9a741f;
+  --color-gold-soft: #f6efe0;
+}
+
+body { @apply bg-[#fcfcfb] text-neutral-800 antialiased; }
+
+@layer components {
+  .card { @apply rounded-xl border border-neutral-200/80 bg-white p-4 sm:p-5; }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm hover:bg-neutral-50; }
+  .btn-gold { @apply border-gold bg-gold text-white hover:bg-gold-dark; }
+  .input { @apply w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm outline-none focus:border-gold; }
+  .label { @apply mb-1 block text-xs font-medium text-neutral-500; }
+  .link { @apply cursor-pointer text-sm text-gold-dark hover:underline; }
+  .tbl { @apply w-full text-left text-sm whitespace-nowrap; }
+  .tbl th { @apply border-b border-neutral-200 px-3 py-2 text-xs font-medium text-neutral-500; }
+  .tbl td { @apply border-b border-neutral-100 px-3 py-2.5; }
+}
